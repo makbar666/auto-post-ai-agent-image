@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Image Gallery</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f2f5;
+            color: #1c1e21;
+        }
+        h1 {
+            text-align: center;
+            color: #007bff;
+        }
+        #image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 10px;
+        }
+        #image-gallery img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s ease-in-out;
+        }
+        #image-gallery img:hover {
+            transform: scale(1.05);
+        }
+        #image-gallery p {
+            text-align: center;
+            grid-column: 1 / -1;
+            color: #606770;
+        }
+    </style>
+</head>
+<body>
+    <h1>Image Gallery from WhatsApp Bot</h1>
+    <p style="text-align: center;">Images you send to the bot will appear here automatically.</p>
+    <div id="image-gallery">
+        <p>Loading images...</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
